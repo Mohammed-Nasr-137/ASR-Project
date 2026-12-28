@@ -5,6 +5,7 @@
 [![PyTorch](https://img.shields.io/badge/ML-PyTorch%20%7C%20CUDA%20%7C%20CPU-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Releases](https://img.shields.io/github/v/release/Mohammed-Nasr-137/ASR-Project?include_prereleases&label=Release)](https://github.com/Mohammed-Nasr-137/ASR-Project/releases)
 
+
 End-to-end desktop studio and CLI pipeline for building a **labelled Arabic speech corpus** from **online videos, local videos, or audio files directly**. It automates media ingestion, acoustic region classification, pause-aware segmentation, multi-estimator SNR scoring, dual Arabic ASR transcription with agreement checking, speaker-clustered Arabic dialect tagging, interactive spectrogram editing, and human-in-the-loop review with full audit logging.
 
 Repository: <https://github.com/Mohammed-Nasr-137/ASR-Project>
